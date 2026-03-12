@@ -1,0 +1,3 @@
+"The IDR logo uses a cube-inspired geometric icon to symbolize the structural integrity and resilience required in managing digital and AI risks.
+The palette of safety orange, white, and black was chosen to create a modern, minimalist tech-education feel that stands out in professional environments.
+For typography, I selected a clean sans-serif font to ensure maximum legibility even at small sizes like favicons and mobile headers."
